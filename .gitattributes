@@ -1,0 +1,13 @@
+# Force des fins de ligne Unix (LF) dans le dépôt ET dans la copie de travail,
+# quelle que soit la configuration Git globale/système (core.autocrlf=true sur ce poste).
+* text=auto eol=lf
+
+# Scripts Windows : CRLF obligatoire
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binaires
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jar binary
